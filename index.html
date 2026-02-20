@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="vendor/normalize.css">
+  <link rel="stylesheet" href="vendor/fonts.css">
+  <link rel="stylesheet" href="pages/index.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="header__title">To-Do App</h1>
+    </header>
+    <main class="content">
+      <section class="todo-section">
+        <div class="todo-counter" id="todo-counter"></div>
+        <ul class="todo-list"></ul>
+        <button class="button todo-section__add-btn" id="add-todo-btn" type="button">Add To-Do</button>
+      </section>
+    </main>
+    <div class="popup" id="todo-popup">
+      <div class="popup__container">
+        <button class="popup__close" type="button" aria-label="Close popup"></button>
+        <form class="form" name="todo-form" novalidate>
+          <h2 class="form__title">New To-Do</h2>
+          <input type="text" name="title" class="form__input" placeholder="Title" required minlength="1" maxlength="50">
+          <span class="form__input-error"></span>
+          <button class="form__submit" type="submit">Add</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="vendor/Popup.js" type="module"></script>
+  <script src="components/Todo.js" type="module"></script>
+  <script src="components/FormValidator.js" type="module"></script>
+  <script src="components/Section.js" type="module"></script>
+  <script src="components/PopupWithForm.js" type="module"></script>
+  <script src="components/TodoCounter.js" type="module"></script>
+  <script src="utils/constants.js" type="module"></script>
+  <script src="index.js" type="module"></script>
+</body>
+</html>
